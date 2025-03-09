@@ -275,7 +275,6 @@ PRODUCT_PACKAGES += \
     libOpenCL \
     libQSEEComAPI \
     libVkLayer_q3dtools \
-    lib_SoundBooster_ver1050 \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -529,6 +528,15 @@ PRODUCT_PACKAGES += \
     libmmcamera_mfnr \
     libmpbase \
     libnanopb \
+    libnetmgr \
+    libnetmgr_common \
+    libnetmgr_datapath_proxy \
+    libnetmgr_sscm3 \
+    libnetmgr_utils \
+    libnetmgrmodemproxy \
+    libnetmgrportutils \
+    libnetmgrxfrmutils \
+    libnlnetmgr \
     libofflinedump \
     libofflinelog \
     libopencv \
@@ -546,6 +554,7 @@ PRODUCT_PACKAGES += \
     libsec-ril \
     libsensorlistener \
     libsensorndkbridge \
+    libshsc \
     libskeymaster4device \
     libsnpe_dsp_domains_v3 \
     libsnpe_wrapper \
@@ -561,9 +570,12 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.camera.postproc@1.0-service-impl \
     vendor.qti.hardware.fm@1.0 \
     vendor.samsung.hardware.hyper-V2-ndk_platform \
-    vendor.samsung.hardware.radio.bridge@2.0 \
-    vendor.samsung.hardware.radio.bridge@2.1 \
-    vendor.samsung.hardware.radio.channel@2.0 \
+    vendor.samsung.hardware.radio-V1-ndk \
+    vendor.samsung.hardware.radio.bridge-V1-ndk \
+    vendor.samsung.hardware.radio.channel-V1-ndk \
+    vendor.samsung.hardware.radio.data-V1-ndk \
+    vendor.samsung.hardware.radio.messaging-V1-ndk \
+    vendor.samsung.hardware.radio.sim-V1-ndk \
     vendor_lib_rfsa_adsp_bm2n06_bin \
     vendor_lib_rfsa_adsp_bm2n08_bin \
     vendor_lib_rfsa_adsp_bm2n12_bin \
@@ -590,6 +602,7 @@ PRODUCT_PACKAGES += \
     com.android.hotwordenrollment.common.util \
     android.hardware.gnss@2.1-service-qti.xml \
     manifest_android.hardware.drm@1.3-service.widevine.xml \
+    vendor.samsung.hardware.radio.exclude.qcom.xml \
     vendor.samsung.hardware.thermal@1.0-manifest.xml \
     adpl \
     adsprpcd \
