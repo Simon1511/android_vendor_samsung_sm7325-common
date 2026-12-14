@@ -283,7 +283,6 @@ PRODUCT_PACKAGES += \
     libadsp_default_listener \
     libadsprpc \
     libaudcal \
-    libaudioconfigstore \
     libbatching \
     libbthost_if \
     libc2d30_bltlib \
@@ -451,32 +450,11 @@ PRODUCT_PACKAGES += \
     vendor.samsung.hardware.bluetooth@2.0 \
     vendor.samsung.hardware.gnss@2.0 \
     vendor.samsung.hardware.thermal@1.0 \
-    lib_SamsungRec_07010 \
-    lib_SoundAlive_SRC384_ver320 \
-    lib_soundaliveresampler \
-    liba2dpoffload \
     libadm \
-    libaudio_log_utils \
     libaudio_soundtrigger \
-    libaudioparsers \
-    libbatterylistener \
-    libcirrusspkrprot \
-    libcomprcapture \
-    libdrc \
-    libexthwplugin \
-    libhdmiedid \
-    libhdmipassthru \
-    libhfp \
     libprofileparamstorage \
-    libqtigef \
-    librecordalive \
-    libsamsungVoipResampler \
     libsecaudiocoreutils \
-    libsecaudioinfo \
-    libsndmonitor \
     libspatializerparamstorage \
-    libspkrprot \
-    libsurround_3mic_proc \
     libwvhidl \
     libwvdrmengine \
     libasphere \
@@ -486,7 +464,6 @@ PRODUCT_PACKAGES += \
     libshoebox \
     libswspatializer \
     spatializer-aidl-V1-cpp \
-    vendor.qti.hardware.audiohalext@1.0 \
     com.qti.chiusecaseselector \
     com.qti.settings.kamorta \
     com.qti.settings.kodiak \
